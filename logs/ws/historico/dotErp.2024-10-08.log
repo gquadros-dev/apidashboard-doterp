@@ -1,0 +1,529 @@
+2024-10-08 14:51:21,309 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 8280 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 14:51:21,311 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 14:51:21,364 - [INFO] -  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-10-08 14:51:21,364 - [INFO] -  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-10-08 14:51:22,270 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 14:51:22,310 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 33 ms. Found 1 JPA repository interfaces.
+2024-10-08 14:51:22,311 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 14:51:22,332 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 10 JPA repository interfaces.
+2024-10-08 14:51:22,780 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$78d8bbc1] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 14:51:22,781 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$da7630e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 14:51:23,297 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 14:51:23,306 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 14:51:23,307 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 14:51:23,307 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 14:51:23,359 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 14:51:23,359 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1994 ms
+2024-10-08 14:51:23,416 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 14:51:23,466 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 14:51:23,488 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 14:51:23,542 - [INFO] -  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.15.Final
+2024-10-08 14:51:23,686 - [INFO] -  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2024-10-08 14:51:23,814 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 14:51:23,961 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 14:51:23,980 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 14:51:24,437 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 14:51:24,451 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 14:51:24,802 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 14:51:24,883 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 14:51:24,884 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 14:51:24,884 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 14:51:24,926 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 14:51:24,930 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 14:51:25,019 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 14:51:25,134 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 14:51:25,135 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 14:51:25,521 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 14:51:25,672 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@56334a4f, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5ec74298, org.springframework.security.web.context.SecurityContextPersistenceFilter@f75a3ff, org.springframework.security.web.header.HeaderWriterFilter@30886a83, org.springframework.web.filter.CorsFilter@23df1a3b, org.springframework.security.web.authentication.logout.LogoutFilter@4055e0d7, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@6313decd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@180ffd3c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@62f78cf7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@447760ec, org.springframework.security.web.session.SessionManagementFilter@fc44c09, org.springframework.security.web.access.ExceptionTranslationFilter@75e7b848, org.springframework.security.web.access.intercept.AuthorizationFilter@6fe39fb]
+2024-10-08 14:51:25,904 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 14:51:25,919 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 14:51:25,935 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 14:51:25,941 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 5.011 seconds (JVM running for 6.049)
+2024-10-08 14:51:25,944 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 14:51:25
+2024-10-08 17:03:38,398 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-08 17:03:38,398 - [INFO] -  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-10-08 17:03:38,401 - [INFO] -  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2024-10-08 17:03:38,406 - [ERROR] -  o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+org.springframework.security.web.firewall.RequestRejectedException: The request was rejected because the URL contained a potentially malicious String "//"
+	at org.springframework.security.web.firewall.StrictHttpFirewall.rejectedBlocklistedUrls(StrictHttpFirewall.java:535)
+	at org.springframework.security.web.firewall.StrictHttpFirewall.getFirewalledRequest(StrictHttpFirewall.java:505)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:206)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1794)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2024-10-08 17:04:46,146 - [INFO] -  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2024-10-08 17:04:46,151 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:04:46,151 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:04:46,153 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Destroying Spring FrameworkServlet 'dispatcherServlet'
+2024-10-08 17:04:46,157 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:04:46,164 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:04:46,165 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:04:46,166 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:04:46,168 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:04:48,859 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:04:48,860 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:04:48,910 - [INFO] -  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-10-08 17:04:48,910 - [INFO] -  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-10-08 17:04:49,401 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:04:49,435 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:04:49,438 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:04:49,466 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:04:49,887 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:04:49,887 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:04:50,325 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:04:50,336 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:04:50,338 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:04:50,338 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:04:50,395 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:04:50,395 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1484 ms
+2024-10-08 17:04:50,495 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:04:50,564 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:04:50,586 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:04:50,625 - [INFO] -  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.15.Final
+2024-10-08 17:04:50,850 - [INFO] -  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2024-10-08 17:04:51,050 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:04:51,209 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:04:51,223 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:04:51,659 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:04:51,675 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:04:52,060 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:04:52,133 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:04:52,134 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:04:52,134 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:04:52,180 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:04:52,181 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:04:52,295 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:04:52,453 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:04:52,453 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:04:52,955 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:04:53,165 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@592863b3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2dce2237, org.springframework.security.web.context.SecurityContextPersistenceFilter@1f0b6d2c, org.springframework.security.web.header.HeaderWriterFilter@71c36458, org.springframework.web.filter.CorsFilter@33c2a8b0, org.springframework.security.web.authentication.logout.LogoutFilter@3d2a5f6b, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@46bb0523, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7baea5e0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7404af48, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4f636433, org.springframework.security.web.session.SessionManagementFilter@2b9484ea, org.springframework.security.web.access.ExceptionTranslationFilter@6161906a, org.springframework.security.web.access.intercept.AuthorizationFilter@c2d02e]
+2024-10-08 17:04:53,458 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:04:53,473 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:04:53,486 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:04:53,494 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 5.029 seconds (JVM running for 6.014)
+2024-10-08 17:04:53,498 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:04:53
+2024-10-08 17:04:59,039 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-08 17:04:59,039 - [INFO] -  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-10-08 17:04:59,040 - [INFO] -  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-10-08 17:04:59,056 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:04:59,090 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:05:12,341 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:05:12,343 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:06:08,454 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:06:08,457 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:07:33,817 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:07:33,819 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:13:32,156 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:13:32,158 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:20:59,504 - [INFO] -  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2024-10-08 17:20:59,511 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:20:59,511 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:20:59,512 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Destroying Spring FrameworkServlet 'dispatcherServlet'
+2024-10-08 17:20:59,514 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:20:59,518 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 17:20:59,523 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:20:59,524 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:20:59,525 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:20:59,526 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:20:59,618 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:20:59,619 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:20:59,730 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:20:59,733 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:20:59,733 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:20:59,749 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:20:59,823 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:20:59,823 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:20:59,886 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:20:59,887 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:20:59,887 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:20:59,887 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:20:59,905 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:20:59,906 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 286 ms
+2024-10-08 17:20:59,921 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:20:59,929 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:20:59,930 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:20:59,946 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:20:59,988 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:20:59,989 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:21:00,020 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:21:00,020 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:21:00,103 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:21:00,141 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:21:00,143 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:21:00,143 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:21:00,188 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:21:00,188 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:21:00,233 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:21:00,298 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:21:00,300 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:21:00,600 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:21:00,699 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@65c9c0fe, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@42a3233e, org.springframework.security.web.context.SecurityContextPersistenceFilter@7cf6a79, org.springframework.security.web.header.HeaderWriterFilter@206cfdb6, org.springframework.web.filter.CorsFilter@649e476c, org.springframework.security.web.authentication.logout.LogoutFilter@3e2c4151, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@1ca2327e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1c721a31, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5b34d544, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6922b843, org.springframework.security.web.session.SessionManagementFilter@3de480b9, org.springframework.security.web.access.ExceptionTranslationFilter@34d5ee67, org.springframework.security.web.access.intercept.AuthorizationFilter@54a3906e]
+2024-10-08 17:21:00,832 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:21:00,847 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:21:00,849 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:21:00,856 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 1.27 seconds (JVM running for 973.375)
+2024-10-08 17:21:00,858 - [INFO] -  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2024-10-08 17:21:00,859 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:21:00
+2024-10-08 17:21:22,724 - [INFO] -  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2024-10-08 17:21:22,729 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:21:22,729 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:21:22,731 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:21:22,732 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 17:21:22,736 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:21:22,737 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:21:22,737 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:21:22,740 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:21:22,826 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:21:22,827 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:21:22,938 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:21:22,942 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:21:22,944 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:21:22,966 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:21:23,060 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:21:23,060 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:21:23,162 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:21:23,163 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:21:23,163 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:21:23,163 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:21:23,174 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:21:23,174 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 345 ms
+2024-10-08 17:21:23,188 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:21:23,194 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:21:23,196 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:21:23,209 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:21:23,249 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:21:23,249 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:21:23,268 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:21:23,268 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:21:23,361 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:21:23,401 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:21:23,402 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:21:23,402 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:21:23,462 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:21:23,463 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:21:23,504 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:21:23,579 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:21:23,579 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:21:23,876 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:21:23,954 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6dedaf43, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@262de9a6, org.springframework.security.web.context.SecurityContextPersistenceFilter@18393002, org.springframework.security.web.header.HeaderWriterFilter@b11df44, org.springframework.web.filter.CorsFilter@50ce749f, org.springframework.security.web.authentication.logout.LogoutFilter@4e39e934, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@25f1cdcf, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@8c04e2f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@dae4b8c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7b7a54fc, org.springframework.security.web.session.SessionManagementFilter@58094c81, org.springframework.security.web.access.ExceptionTranslationFilter@5748e43e, org.springframework.security.web.access.intercept.AuthorizationFilter@3b8fa6cd]
+2024-10-08 17:21:24,040 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:21:24,048 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:21:24,050 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:21:24,054 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 1.255 seconds (JVM running for 996.573)
+2024-10-08 17:21:24,056 - [INFO] -  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2024-10-08 17:21:24,056 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:21:24
+2024-10-08 17:21:34,723 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-08 17:21:34,723 - [INFO] -  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-10-08 17:21:34,723 - [INFO] -  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2024-10-08 17:25:02,485 - [INFO] -  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2024-10-08 17:25:02,487 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:02,487 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:25:02,487 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Destroying Spring FrameworkServlet 'dispatcherServlet'
+2024-10-08 17:25:02,490 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:02,491 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:02,492 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:25:02,494 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:25:02,494 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:25:02,495 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:25:02,585 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:25:02,585 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:25:02,723 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:25:02,727 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:25:02,728 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:25:02,742 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:25:02,844 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:25:02,844 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:25:02,907 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:25:02,908 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:02,908 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:25:02,908 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:25:02,924 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:25:02,924 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 336 ms
+2024-10-08 17:25:02,945 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:25:02,956 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:25:02,957 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:25:02,975 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:25:03,015 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:25:03,015 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:25:03,037 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:25:03,037 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:25:03,118 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:25:03,155 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:25:03,157 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:25:03,157 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:25:03,203 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:25:03,203 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:25:03,239 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:25:03,300 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:25:03,301 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:25:03,592 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:25:03,666 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@139e9859, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6d51815a, org.springframework.security.web.context.SecurityContextPersistenceFilter@165441b9, org.springframework.security.web.header.HeaderWriterFilter@60cb6ee5, org.springframework.web.filter.CorsFilter@639cb05c, org.springframework.security.web.authentication.logout.LogoutFilter@94cb39f, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@7e95b085, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@56cf98f6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6dc8688c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@305e3532, org.springframework.security.web.session.SessionManagementFilter@1cf99816, org.springframework.security.web.access.ExceptionTranslationFilter@199b3815, org.springframework.security.web.access.intercept.AuthorizationFilter@6d585570]
+2024-10-08 17:25:03,757 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:25:03,764 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:03,767 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:25:03,770 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 1.221 seconds (JVM running for 1216.289)
+2024-10-08 17:25:03,772 - [INFO] -  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2024-10-08 17:25:03,773 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:25:03
+2024-10-08 17:25:23,580 - [INFO] -  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2024-10-08 17:25:23,583 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:23,583 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:25:23,584 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:23,585 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:23,592 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:25:23,592 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:25:23,592 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:25:23,594 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:25:23,655 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:25:23,655 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:25:23,768 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:25:23,771 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:25:23,772 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:25:23,786 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:25:23,847 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:25:23,847 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:25:23,890 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:25:23,891 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:23,891 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:25:23,891 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:25:23,903 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:25:23,903 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 246 ms
+2024-10-08 17:25:23,917 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:25:23,922 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:25:23,923 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:25:23,936 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:25:23,976 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:25:23,976 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:25:23,994 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:25:23,994 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:25:24,057 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:25:24,124 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:25:24,125 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:25:24,125 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:25:24,184 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:25:24,184 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:25:24,249 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:25:24,328 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:25:24,328 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:25:24,574 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:25:24,673 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6421d35e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3979ffcd, org.springframework.security.web.context.SecurityContextPersistenceFilter@4e08983c, org.springframework.security.web.header.HeaderWriterFilter@2904b28, org.springframework.web.filter.CorsFilter@4daa48d9, org.springframework.security.web.authentication.logout.LogoutFilter@7f533844, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@29108308, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@71845ef7, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@714d92e4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@608f8aa7, org.springframework.security.web.session.SessionManagementFilter@45883a2d, org.springframework.security.web.access.ExceptionTranslationFilter@39d0cc76, org.springframework.security.web.access.intercept.AuthorizationFilter@31b4cf67]
+2024-10-08 17:25:24,747 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:25:24,756 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:24,758 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:25:24,761 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 1.128 seconds (JVM running for 1237.28)
+2024-10-08 17:25:24,763 - [INFO] -  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2024-10-08 17:25:24,765 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:25:24
+2024-10-08 17:25:26,163 - [INFO] -  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2024-10-08 17:25:26,167 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:26,167 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:25:26,169 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:26,171 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:26,175 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:25:26,175 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:25:26,175 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:25:26,177 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:25:26,267 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:25:26,267 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:25:26,365 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:25:26,370 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:25:26,370 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:25:26,386 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:25:26,446 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:25:26,446 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:25:26,502 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:25:26,503 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:26,504 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:25:26,504 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:25:26,518 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:25:26,519 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 251 ms
+2024-10-08 17:25:26,534 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:25:26,540 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:25:26,541 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:25:26,553 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:25:26,595 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:25:26,595 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:25:26,610 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:25:26,611 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:25:26,696 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:25:26,734 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:25:26,735 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:25:26,735 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:25:26,783 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:25:26,784 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:25:26,815 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:25:26,876 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:25:26,876 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:25:27,123 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:25:27,192 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5729be72, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4e427731, org.springframework.security.web.context.SecurityContextPersistenceFilter@a913467, org.springframework.security.web.header.HeaderWriterFilter@499c83e6, org.springframework.web.filter.CorsFilter@b9e9395, org.springframework.security.web.authentication.logout.LogoutFilter@6b12186c, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@6994fb47, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7791c71, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2ad72ccb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@459e0f62, org.springframework.security.web.session.SessionManagementFilter@7e179426, org.springframework.security.web.access.ExceptionTranslationFilter@1818c88, org.springframework.security.web.access.intercept.AuthorizationFilter@3765cadc]
+2024-10-08 17:25:27,277 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:25:27,286 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:25:27,289 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:25:27,292 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 1.053 seconds (JVM running for 1239.811)
+2024-10-08 17:25:27,293 - [INFO] -  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2024-10-08 17:25:27,294 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:25:27
+2024-10-08 17:25:34,140 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-08 17:25:34,140 - [INFO] -  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-10-08 17:25:34,140 - [INFO] -  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2024-10-08 17:28:38,156 - [INFO] -  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2024-10-08 17:28:38,160 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:28:38,160 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 17:28:38,160 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Destroying Spring FrameworkServlet 'dispatcherServlet'
+2024-10-08 17:28:38,162 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 17:28:38,165 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 17:28:38,168 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:28:38,169 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:28:38,170 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 17:28:38,174 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 17:28:38,262 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 13140 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 17:28:38,262 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 17:28:38,400 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:28:38,405 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interfaces.
+2024-10-08 17:28:38,406 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 17:28:38,436 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 10 JPA repository interfaces.
+2024-10-08 17:28:38,511 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$6b30af9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:28:38,511 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$9b81b246] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 17:28:38,571 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 17:28:38,572 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 17:28:38,572 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 17:28:38,572 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 17:28:38,586 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 17:28:38,586 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 321 ms
+2024-10-08 17:28:38,601 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 17:28:38,607 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 17:28:38,608 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 17:28:38,622 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 17:28:38,667 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 17:28:38,667 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:28:38,687 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:28:38,689 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 17:28:38,757 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 17:28:38,790 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 17:28:38,791 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 17:28:38,791 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 17:28:38,840 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 17:28:38,840 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 17:28:38,877 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 17:28:38,952 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 17:28:38,952 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 17:28:39,205 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 17:28:39,267 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4f68c2e8, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@32c01192, org.springframework.security.web.context.SecurityContextPersistenceFilter@2dc44127, org.springframework.security.web.header.HeaderWriterFilter@14f45a0a, org.springframework.web.filter.CorsFilter@20ec89c5, org.springframework.security.web.authentication.logout.LogoutFilter@66d75563, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@152341eb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@53eb1e9e, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@65f92ae3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2fcfa82a, org.springframework.security.web.session.SessionManagementFilter@377762f9, org.springframework.security.web.access.ExceptionTranslationFilter@3009cb1a, org.springframework.security.web.access.intercept.AuthorizationFilter@41c129b0]
+2024-10-08 17:28:39,354 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 17:28:39,364 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 17:28:39,368 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 17:28:39,372 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 1.148 seconds (JVM running for 1431.891)
+2024-10-08 17:28:39,374 - [INFO] -  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2024-10-08 17:28:39,374 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 17:28:39
+2024-10-08 17:29:01,946 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-08 17:29:01,947 - [INFO] -  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-10-08 17:29:01,948 - [INFO] -  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-10-08 17:29:01,950 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:29:01,961 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:29:22,849 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:29:22,850 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 17:29:58,012 - [WARN] -  c.d.security.JwtAuthenticationFilter - Não foi possível encontrar a string do portador, ignorará o cabeçalho
+2024-10-08 17:29:58,014 - [ERROR] -  c.d.controller.dot.NotasController - null
+2024-10-08 19:02:58,421 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s566ms508µs900ns).
+2024-10-08 19:02:59,638 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s750ms828µs).
+2024-10-08 19:03:00,255 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s728ms602µs500ns).
+2024-10-08 19:03:02,742 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s590ms283µs700ns).
+2024-10-08 19:03:06,185 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s567ms285µs200ns).
+2024-10-08 19:03:09,130 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s566ms293µs300ns).
+2024-10-08 19:03:14,546 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - masterdb-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s567ms621µs600ns).
+2024-10-08 19:03:14,732 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=1h19m35s567ms624µs700ns).
+2024-10-08 19:15:57,793 - [INFO] -  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2024-10-08 19:15:57,797 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 19:15:57,797 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 19:15:57,797 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Destroying Spring FrameworkServlet 'dispatcherServlet'
+2024-10-08 19:15:57,800 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 19:15:57,800 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-501"]
+2024-10-08 19:15:57,803 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 19:15:57,804 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 19:15:57,804 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 19:15:57,809 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
+2024-10-08 19:16:00,700 - [INFO] -  com.doterp.WebServiceApplication - Starting WebServiceApplication using Java 21.0.4 on Computador with PID 22752 (D:\Projects\APIDot\WsDotERP\target\classes started by Gabriel in D:\Projects\APIDot\WsDotERP)
+2024-10-08 19:16:00,702 - [INFO] -  com.doterp.WebServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2024-10-08 19:16:00,759 - [INFO] -  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-10-08 19:16:00,759 - [INFO] -  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-10-08 19:16:01,237 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 19:16:01,277 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 1 JPA repository interfaces.
+2024-10-08 19:16:01,279 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-10-08 19:16:01,310 - [INFO] -  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 10 JPA repository interfaces.
+2024-10-08 19:16:01,747 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfigProperties' of type [com.doterp.mastertenant.config.MasterDatabaseConfigProperties$$EnhancerBySpringCGLIB$$4176699c] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 19:16:01,748 - [INFO] -  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'masterDatabaseConfig' of type [com.doterp.mastertenant.config.MasterDatabaseConfig$$EnhancerBySpringCGLIB$$d64510e9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-10-08 19:16:02,240 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 501 (http)
+2024-10-08 19:16:02,248 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-501"]
+2024-10-08 19:16:02,250 - [INFO] -  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-10-08 19:16:02,250 - [INFO] -  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2024-10-08 19:16:02,318 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-10-08 19:16:02,318 - [INFO] -  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1559 ms
+2024-10-08 19:16:02,386 - [INFO] -  c.d.m.config.MasterDatabaseConfig - Configuração de masterDataSource bem-sucedida.
+2024-10-08 19:16:02,443 - [INFO] -  c.d.m.config.MasterDatabaseConfig - A configuração de masterEntityManagerFactory foi bem-sucedida.
+2024-10-08 19:16:02,472 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: masterdb-persistence-unit]
+2024-10-08 19:16:02,514 - [INFO] -  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.15.Final
+2024-10-08 19:16:02,664 - [INFO] -  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2024-10-08 19:16:02,800 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Starting...
+2024-10-08 19:16:02,979 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Start completed.
+2024-10-08 19:16:02,994 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 19:16:03,484 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 19:16:03,498 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 19:16:04,065 - [INFO] -  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: tenantdb-persistence-unit]
+2024-10-08 19:16:04,185 - [INFO] -  c.d.t.c.DataSourceBasedMultiTenantConnectionProviderImpl - selectAnyDataSource() chamada de método...Total tenants:1 Selecionada: ManiadeVestir
+2024-10-08 19:16:04,185 - [INFO] -  com.doterp.util.DataSourceUtil - Fonte de dados configurada:ManiadeVestirNome do pool de conexões:ManiadeVestir-connection-pool
+2024-10-08 19:16:04,186 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Starting...
+2024-10-08 19:16:04,252 - [INFO] -  com.zaxxer.hikari.HikariDataSource - ManiadeVestir-connection-pool - Start completed.
+2024-10-08 19:16:04,252 - [INFO] -  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-10-08 19:16:04,389 - [INFO] -  org.hibernate.tuple.PojoInstantiator - HHH000182: No default (no-argument) constructor for class: com.doterp.bean.dashboard.DadosGerais (class must be instantiated by Interceptor)
+2024-10-08 19:16:04,563 - [INFO] -  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-10-08 19:16:04,565 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 19:16:05,146 - [WARN] -  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-10-08 19:16:05,409 - [INFO] -  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2d2b16f2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4951efb0, org.springframework.security.web.context.SecurityContextPersistenceFilter@6f44c56b, org.springframework.security.web.header.HeaderWriterFilter@40e28358, org.springframework.web.filter.CorsFilter@5c03cad3, org.springframework.security.web.authentication.logout.LogoutFilter@526415c, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@669e7b22, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6ad81511, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6a25fca5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4e5f4c48, org.springframework.security.web.session.SessionManagementFilter@494a4f8a, org.springframework.security.web.access.ExceptionTranslationFilter@18df6b39, org.springframework.security.web.access.intercept.AuthorizationFilter@7ac9a2db]
+2024-10-08 19:16:05,741 - [INFO] -  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2024-10-08 19:16:05,760 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-501"]
+2024-10-08 19:16:05,780 - [INFO] -  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 501 (http) with context path ''
+2024-10-08 19:16:05,791 - [INFO] -  com.doterp.WebServiceApplication - Started WebServiceApplication in 5.472 seconds (JVM running for 6.529)
+2024-10-08 19:16:05,794 - [INFO] -  com.doterp.WebServiceApplication - Applicação iniciada...2024-10-08 19:16:05
+2024-10-08 19:19:20,100 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-10-08 19:19:20,100 - [INFO] -  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-10-08 19:19:20,101 - [INFO] -  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-10-08 19:40:00,087 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - masterdb-connection-pool - Thread starvation or clock leap detected (housekeeper delta=4m56s703ms517µs200ns).
+2024-10-08 19:40:01,396 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=4m56s695ms612µs).
+2024-10-08 20:24:32,047 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - masterdb-connection-pool - Thread starvation or clock leap detected (housekeeper delta=11m6s652ms812µs).
+2024-10-08 20:24:33,394 - [WARN] -  com.zaxxer.hikari.pool.HikariPool - ManiadeVestir-connection-pool - Thread starvation or clock leap detected (housekeeper delta=11m6s659ms185µs100ns).
+2024-10-08 20:39:36,219 - [INFO] -  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2024-10-08 20:39:36,224 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-501"]
+2024-10-08 20:39:36,224 - [INFO] -  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2024-10-08 20:39:36,226 - [INFO] -  o.a.c.c.C.[Tomcat].[localhost].[/] - Destroying Spring FrameworkServlet 'dispatcherServlet'
+2024-10-08 20:39:36,229 - [INFO] -  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-501"]
+2024-10-08 20:39:36,237 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'tenantdb-persistence-unit'
+2024-10-08 20:39:36,238 - [INFO] -  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'masterdb-persistence-unit'
+2024-10-08 20:39:36,239 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown initiated...
+2024-10-08 20:39:36,241 - [INFO] -  com.zaxxer.hikari.HikariDataSource - masterdb-connection-pool - Shutdown completed.
